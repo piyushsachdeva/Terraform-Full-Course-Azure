@@ -5,9 +5,9 @@ Welcome to the comprehensive Terraform with Azure video course! This repository 
 ## 🎯 Course Overview
 This course consists of video lessons covering basic to advanced Terraform concepts with Azure cloud, including hands-on projects and real-world scenarios.
 
-Note: If you found the content helpful, consider giving the repository a star ⭐
+Note: If you found the content helpful, consider giving the repository a starhjghjghj ⭐
 
-## 🔗 Join our community 👇
+## 🔗 Join our communityjhgjghjghj 👇
 
 
 <a href="https://youtube.com/@techtutorialswithpiyush"><img src="https://www.freeiconspng.com/thumbs/youtube-icon/video-youtube-icon--14.png" height="60px"></img></a>
